@@ -36,7 +36,9 @@
   .acciones { margin-top: auto; display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
   .boton { display: inline-block; padding: 8px 16px; border-radius: 8px; background: #8b6cf0; color: #fff; text-decoration: none; font-weight: 600; font-size: 14px; }
   .boton:hover { background: #7656dd; }
-  .boton.claro { background: transparent; border: 1px solid #8b6cf0; color: #cfc4ff; }
+  .enlace { color: #cfc4ff; font-size: 14px; font-weight: 600; overflow-wrap: anywhere; }
+  .enlace:hover { color: #fff; }
+  .boton.claro {background: transparent; border: 1px solid #8b6cf0; color: #cfc4ff; }
   .boton.claro:hover { background: rgba(139, 108, 240, .15); }
 
   footer { text-align: center; color: #8f88c4; font-size: 13px; margin-top: 36px; }
@@ -61,20 +63,20 @@
     <div class="tarjeta">
       <a class="cuadro qr" href="https://aguscruz0715-ctrl.github.io/lumi/"><img src="img/qr_juego.png" alt="Código QR del juego"></a>
       <h2>Jugar en línea</h2>
-      <p>Escanea el código o toca el botón para jugar en el navegador, en computadora o celular.</p>
-      <div class="acciones"><a class="boton" href="https://aguscruz0715-ctrl.github.io/lumi/">Abrir el juego</a></div>
+      <p>Escanea el código o entra al enlace para jugar en el navegador, en computadora o celular.</p>
+      <div class="acciones"><a class="enlace" href="https://aguscruz0715-ctrl.github.io/lumi/">https://aguscruz0715-ctrl.github.io/lumi/</a></div>
     </div>
 
     <div class="tarjeta">
       <div class="cuadro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M10 6h1M10 9h1M10 12h1M9.5 15h2v3h-2z"/></svg></div>
       <h2>Proyecto para Processing</h2>
-      <p>Trae el código fuente y el manual de usuario.</p>
+      <p>Código fuente completo del juego.</p>
       <ol>
         <li>Descomprime el .zip.</li>
         <li>En Processing 4 abre <code>Lumi/Lumi.pde</code>.</li>
         <li>Pulsa <b>Ejecutar</b> (Ctrl + R).</li>
       </ol>
-      <div class="acciones"><a class="boton" href="descargas/Lumi_proyecto.zip" download>Descargar .zip</a></div>
+      <div class="acciones"><a class="boton" href="descargas/Lumi.zip" download="Lumi.zip">Descargar .zip</a></div>
     </div>
 
     <div class="tarjeta">
